@@ -1,11 +1,11 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-11-28T19:15:55+00:00",
+ "updated": "2026-11-28T20:18:39+00:00",
  "ipos": [
   {
    "src": 1443,
-   "name": "Integris Medtech  Ltd (MAINBOARD)",
-   "exch": "Tentative Dates",
+   "name": "Integris Medtech  Ltd",
+   "exch": "Mainboard",
    "status": "upcoming",
    "priceLow": 0.0,
    "priceHigh": 0.0,
@@ -13,10 +13,10 @@
    "gmp": 0.0,
    "gmpPct": 0,
    "issueCr": 0.0,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "allot": "2026-12-10",
-   "listing": "2026-12-14",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "allot": "2026-12-09",
+   "listing": "2026-12-11",
    "subs": 0,
    "qibCr": "",
    "mfCr": ""
