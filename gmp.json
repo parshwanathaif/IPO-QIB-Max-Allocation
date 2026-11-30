@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-11-30T18:24:17+00:00",
+ "updated": "2026-11-30T19:36:52+00:00",
  "ipos": [
   {
    "src": 1458,
@@ -177,7 +177,7 @@
    "src": 1435,
    "name": "A J Packaging Ltd.",
    "exch": "NSE SME",
-   "status": "upcoming",
+   "status": "open",
    "priceLow": 175.0,
    "priceHigh": 180.0,
    "lot": 800,
@@ -196,7 +196,7 @@
    "src": 1454,
    "name": "Matangi Rubber Ltd",
    "exch": "Mainboard",
-   "status": "upcoming",
+   "status": "open",
    "priceLow": 163.0,
    "priceHigh": 172.0,
    "lot": 87,
