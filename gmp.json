@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-11-30T11:12:50+00:00",
+ "updated": "2026-11-30T12:23:49+00:00",
  "ipos": [
   {
    "src": 1458,
@@ -29,8 +29,8 @@
    "priceLow": 450.0,
    "priceHigh": 473.0,
    "lot": 31,
-   "gmp": 533.0,
-   "gmpPct": 112.68,
+   "gmp": 523.0,
+   "gmpPct": 110.57,
    "issueCr": 1112.6,
    "open": "2026-12-04",
    "close": "2026-12-08",
@@ -124,8 +124,8 @@
    "priceLow": 625.0,
    "priceHigh": 657.0,
    "lot": 22,
-   "gmp": 827.0,
-   "gmpPct": 125.88,
+   "gmp": 818.0,
+   "gmpPct": 124.51,
    "issueCr": 2830.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
@@ -236,7 +236,7 @@
    "src": 1440,
    "name": "Foodlink F&B Holdings (India) Ltd",
    "exch": "Mainboard",
-   "status": "open",
+   "status": "closed",
    "priceLow": 181.0,
    "priceHigh": 191.0,
    "lot": 78,
