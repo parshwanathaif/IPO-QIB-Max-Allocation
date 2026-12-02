@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-01T22:20:20+00:00",
+ "updated": "2026-12-02T00:08:43+00:00",
  "ipos": [
   {
    "src": 1418,
@@ -26,12 +26,12 @@
    "name": "Gujarat Victory Forging Ltd.",
    "exch": "Mainboard",
    "status": "upcoming",
-   "priceLow": 0.0,
-   "priceHigh": 0.0,
-   "lot": 0,
-   "gmp": 0.0,
-   "gmpPct": 0,
-   "issueCr": 0.0,
+   "priceLow": 142.0,
+   "priceHigh": 152.0,
+   "lot": 98,
+   "gmp": 152.0,
+   "gmpPct": 100.0,
+   "issueCr": 281.2,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "allot": "2026-12-10",
