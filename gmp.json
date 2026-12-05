@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-05T13:51:32+00:00",
+ "updated": "2026-12-05T21:46:22+00:00",
  "ipos": [
   {
    "src": 1469,
@@ -276,8 +276,8 @@
    "priceLow": 611.0,
    "priceHigh": 642.0,
    "lot": 23,
-   "gmp": 674.5,
-   "gmpPct": 105.06,
+   "gmp": 674.0,
+   "gmpPct": 104.98,
    "issueCr": 550.0,
    "open": "2026-12-04",
    "close": "2026-12-08",
@@ -360,8 +360,8 @@
    "priceLow": 625.0,
    "priceHigh": 657.0,
    "lot": 22,
-   "gmp": 883.0,
-   "gmpPct": 134.4,
+   "gmp": 885.0,
+   "gmpPct": 134.7,
    "issueCr": 2830.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
