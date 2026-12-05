@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-04T23:33:49+00:00",
+ "updated": "2026-12-05T04:44:52+00:00",
  "ipos": [
   {
    "src": 1472,
@@ -23,8 +23,8 @@
   },
   {
    "src": 1469,
-   "name": "Social Worth Technologies Ltd (Fibe) (MAINBOARD)",
-   "exch": "Tentative Dates",
+   "name": "Social Worth Technologies Ltd (Fibe)",
+   "exch": "Mainboard",
    "status": "upcoming",
    "priceLow": 0.0,
    "priceHigh": 0.0,
@@ -383,8 +383,8 @@
    "priceLow": 105.0,
    "priceHigh": 111.0,
    "lot": 135,
-   "gmp": 111.2,
-   "gmpPct": 100.18,
+   "gmp": 111.3,
+   "gmpPct": 100.27,
    "issueCr": 800.0,
    "open": "2026-12-02",
    "close": "2026-12-04",
