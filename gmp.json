@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-16T19:56:09+00:00",
+ "updated": "2026-12-17T01:20:19+00:00",
  "ipos": [
   {
    "src": 1492,
@@ -42,12 +42,12 @@
   },
   {
    "src": 1493,
-   "name": "Sagar Defence Engineering Ltd (MAINBOARD)",
-   "exch": "Tentative Lot &amp; Price",
+   "name": "Sagar Defence Engineering Ltd",
+   "exch": "Mainboard",
    "status": "upcoming",
-   "priceLow": 92.0,
+   "priceLow": 93.0,
    "priceHigh": 98.0,
-   "lot": 152,
+   "lot": 153,
    "gmp": 125.0,
    "gmpPct": 127.55,
    "issueCr": 3409.5,
