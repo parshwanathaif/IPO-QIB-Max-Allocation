@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-18T19:50:15+00:00",
+ "updated": "2026-12-18T23:25:34+00:00",
  "ipos": [
   {
    "src": 1489,
@@ -150,11 +150,9 @@
    "close": "2026-12-22",
    "allot": "2026-12-23",
    "listing": "2026-12-28",
-   "subs": 0.01,
-   "qibCr": 220.0,
-   "mfCr": 0.0,
-   "maxQibSh": 14285714,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1486,
@@ -171,11 +169,9 @@
    "close": "2026-12-22",
    "allot": "2026-12-28",
    "listing": "2026-12-31",
-   "subs": 0.0,
-   "qibCr": 225.0,
-   "mfCr": "",
-   "maxQibSh": 28448291,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1487,
@@ -192,11 +188,9 @@
    "close": "2026-12-22",
    "allot": "2026-12-23",
    "listing": "2026-12-28",
-   "subs": 1.68,
-   "qibCr": 3.56,
-   "mfCr": "",
-   "maxQibSh": 1670400,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1485,
@@ -213,11 +207,9 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 2.76,
-   "qibCr": 58.6,
-   "mfCr": 0.0,
-   "maxQibSh": 13405980,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1488,
@@ -234,11 +226,9 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 19.0,
-   "qibCr": 0.65,
-   "mfCr": 0.0,
-   "maxQibSh": 5541600,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1450,
@@ -255,11 +245,9 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 0.0,
-   "qibCr": 83.6,
-   "mfCr": 0.0,
-   "maxQibSh": 10917909,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1484,
@@ -276,11 +264,9 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 10.71,
-   "qibCr": 61.34,
-   "mfCr": 0.0,
-   "maxQibSh": 2621500,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1475,
@@ -297,11 +283,9 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 0.28,
-   "qibCr": 734.56,
-   "mfCr": 48.65,
-   "maxQibSh": 60493222,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1476,
@@ -318,11 +302,9 @@
    "close": "2026-12-18",
    "allot": "2026-12-21",
    "listing": "2026-12-23",
-   "subs": 5.36,
-   "qibCr": 420.58,
-   "mfCr": 676.49,
-   "maxQibSh": 135030909,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1482,
@@ -339,11 +321,9 @@
    "close": "2026-12-18",
    "allot": "2026-12-21",
    "listing": "2026-12-23",
-   "subs": 3.23,
-   "qibCr": 85.0,
-   "mfCr": 45.0,
-   "maxQibSh": 41319446,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1478,
@@ -360,11 +340,9 @@
    "close": "2026-12-17",
    "allot": "2026-12-18",
    "listing": "2026-12-22",
-   "subs": 3.76,
-   "qibCr": 0.73,
-   "mfCr": 0.0,
-   "maxQibSh": 3561000,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1479,
@@ -383,9 +361,7 @@
    "listing": "2026-12-22",
    "subs": 0,
    "qibCr": "",
-   "mfCr": "",
-   "maxQibSh": 1995200,
-   "maxQibSrc": "ipopremium (estimate)"
+   "mfCr": ""
   },
   {
    "src": 1483,
@@ -402,11 +378,9 @@
    "close": "2026-12-17",
    "allot": "2026-12-18",
    "listing": "2026-12-22",
-   "subs": 1.06,
-   "qibCr": 3.79,
-   "mfCr": "",
-   "maxQibSh": 3792000,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   },
   {
    "src": 1452,
@@ -423,11 +397,9 @@
    "close": "2026-12-17",
    "allot": "2026-12-18",
    "listing": "2026-12-22",
-   "subs": 24.7,
-   "qibCr": 10.79,
-   "mfCr": 0.0,
-   "maxQibSh": 3200800,
-   "maxQibSrc": "ipopremium (estimate)"
+   "subs": 0,
+   "qibCr": "",
+   "mfCr": ""
   }
  ]
 }
