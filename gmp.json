@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-22T16:13:02+00:00",
+ "updated": "2026-12-22T21:31:32+00:00",
  "ipos": [
   {
    "src": 1498,
@@ -340,44 +340,6 @@
    "close": "2026-12-21",
    "allot": "2026-12-22",
    "listing": "2026-12-24",
-   "subs": 0,
-   "qibCr": "",
-   "mfCr": ""
-  },
-  {
-   "src": 1476,
-   "name": "Svatantra Microfin Ltd",
-   "exch": "Mainboard",
-   "status": "closed",
-   "priceLow": 104.0,
-   "priceHigh": 110.0,
-   "lot": 136,
-   "gmp": 0.0,
-   "gmpPct": 0.0,
-   "issueCr": 2115.0,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "allot": "2026-12-21",
-   "listing": "2026-12-23",
-   "subs": 0,
-   "qibCr": "",
-   "mfCr": ""
-  },
-  {
-   "src": 1482,
-   "name": "Sillverton Industries Ltd",
-   "exch": "Mainboard",
-   "status": "closed",
-   "priceLow": 68.0,
-   "priceHigh": 72.0,
-   "lot": 208,
-   "gmp": 0.0,
-   "gmpPct": 0.0,
-   "issueCr": 425.0,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "allot": "2026-12-21",
-   "listing": "2026-12-23",
    "subs": 0,
    "qibCr": "",
    "mfCr": ""
