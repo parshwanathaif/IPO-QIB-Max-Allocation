@@ -1,6 +1,6 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-24T07:49:58+00:00",
+ "updated": "2026-12-24T15:29:33+00:00",
  "ipos": [
   {
    "src": 1498,
@@ -101,7 +101,7 @@
    "src": 1494,
    "name": "Maharaja Polyfab Ltd",
    "exch": "BSE SME",
-   "status": "open",
+   "status": "closed",
    "priceLow": 84.0,
    "priceHigh": 84.0,
    "lot": 1600,
@@ -120,7 +120,7 @@
    "src": 1492,
    "name": "Krishna Buildspace Ltd",
    "exch": "Mainboard",
-   "status": "open",
+   "status": "closed",
    "priceLow": 129.0,
    "priceHigh": 136.0,
    "lot": 110,
@@ -139,7 +139,7 @@
    "src": 1493,
    "name": "Sagar Defence Engineering Ltd",
    "exch": "Mainboard",
-   "status": "open",
+   "status": "closed",
    "priceLow": 93.0,
    "priceHigh": 98.0,
    "lot": 153,
@@ -158,7 +158,7 @@
    "src": 1362,
    "name": "Supreet Chemicals Ltd",
    "exch": "Mainboard",
-   "status": "open",
+   "status": "closed",
    "priceLow": 134.0,
    "priceHigh": 142.0,
    "lot": 105,
